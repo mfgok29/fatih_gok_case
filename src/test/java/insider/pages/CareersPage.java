@@ -8,13 +8,6 @@ import org.openqa.selenium.support.FindBy;
 public class CareersPage extends BasePage{
 
 
-
-    @FindBy(id = "page-head")
-    public WebElement careersPageHead;
-
-    @FindBy(xpath = "//*[text()='See all teams']")
-    public WebElement seeAllTeamsButton;
-
     @FindBy(id = "career-find-our-calling")
     public WebElement allTeamsBlocks;
 
@@ -24,6 +17,4 @@ public class CareersPage extends BasePage{
     @FindBy(xpath = "//*[text()='Life at Insider']")
     public WebElement lifeAtInsider;
 
-    @FindBy(xpath = "//*[text()='Quality Assurance']")
-    public WebElement qualityAssuranceButton;
 }

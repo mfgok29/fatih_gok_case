@@ -10,8 +10,6 @@ import java.util.List;
 public class OpenPositionPage extends BasePage{
 
 
-
-
     @FindBy(id = "filter-by-location")
     public WebElement locationDropdown;
 
